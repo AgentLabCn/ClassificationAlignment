@@ -1,0 +1,633 @@
+[
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#American_History",
+  "name": "American History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#American_History"
+   ]
+  ],
+  "path": "Courses > History > American History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Ancient_European_History",
+  "name": "Ancient European History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Ancient_European_History"
+   ]
+  ],
+  "path": "Courses > History > Ancient European History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_History",
+  "name": "Asian History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_History"
+   ]
+  ],
+  "path": "Courses > History > Asian History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+  "name": "Asian Studies",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+   ]
+  ],
+  "path": "Courses > Asian Studies",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Astronomy",
+  "name": "Astronomy",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Astronomy"
+   ]
+  ],
+  "path": "Courses > Astronomy",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Astronomy"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Chemical_Engineering",
+  "name": "Chemical Engineering",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Chemical_Engineering"
+   ]
+  ],
+  "path": "Courses > Chemical Engineering",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Chemical_Engineering"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Chinese",
+  "name": "Chinese",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Chinese"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Chinese",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Civil_and_Environmental_Engineering",
+  "name": "Civil and Environmental Engineering",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Civil_and_Environmental_Engineering"
+   ]
+  ],
+  "path": "Courses > Civil and Environmental Engineering",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Civil_and_Environmental_Engineering"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics",
+  "name": "Classics",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics"
+   ]
+  ],
+  "path": "Courses > Classics",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Computer_Science",
+  "name": "Computer Science",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Computer_Science"
+   ]
+  ],
+  "path": "Courses > Computer Science",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Computer_Science"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+  "name": "Courses",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+   ]
+  ],
+  "path": "Courses",
+  "branch_ids": [],
+  "is_branch": false,
+  "bypass_pruning": true,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Earth_and_Atmospheric_Sciences",
+  "name": "Earth and Atmospheric Sciences",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Earth_and_Atmospheric_Sciences"
+   ]
+  ],
+  "path": "Courses > Earth and Atmospheric Sciences",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Earth_and_Atmospheric_Sciences"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Economics",
+  "name": "Economics",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Economics"
+   ]
+  ],
+  "path": "Courses > Economics",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Economics"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Electrical_and_Computer_Engineering",
+  "name": "Electrical and Computer Engineering",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Electrical_and_Computer_Engineering"
+   ]
+  ],
+  "path": "Courses > Electrical and Computer Engineering",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Electrical_and_Computer_Engineering"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#English",
+  "name": "English",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#English"
+   ]
+  ],
+  "path": "Courses > English",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#English"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Greek",
+  "name": "Greek",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Greek"
+   ]
+  ],
+  "path": "Courses > Classics > Greek",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Hindi",
+  "name": "Hindi",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Hindi"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Hindi",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History",
+  "name": "History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+   ]
+  ],
+  "path": "Courses > History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Indonesian",
+  "name": "Indonesian",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Indonesian"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Indonesian",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Japanese",
+  "name": "Japanese",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Japanese"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Japanese",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Korean",
+  "name": "Korean",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Korean"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Korean",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Latin",
+  "name": "Latin",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Latin"
+   ]
+  ],
+  "path": "Courses > Classics > Latin",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Classics"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Latin_American_History",
+  "name": "Latin American History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Latin_American_History"
+   ]
+  ],
+  "path": "Courses > History > Latin American History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Linguistics",
+  "name": "Linguistics",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Linguistics"
+   ]
+  ],
+  "path": "Courses > Linguistics",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Linguistics"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Materials_Science_and_Engineering",
+  "name": "Materials Science and Engineering",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Materials_Science_and_Engineering"
+   ]
+  ],
+  "path": "Courses > Materials Science and Engineering",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Materials_Science_and_Engineering"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Mathematics",
+  "name": "Mathematics",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Mathematics"
+   ]
+  ],
+  "path": "Courses > Mathematics",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Mathematics"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Medieval__Renaissance__and_Early_Modern_European_History",
+  "name": "Medieval, Renaissance, and Early Modern European History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Medieval__Renaissance__and_Early_Modern_European_History"
+   ]
+  ],
+  "path": "Courses > History > Medieval, Renaissance, and Early Modern European History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Modern_European_History",
+  "name": "Modern European History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Modern_European_History"
+   ]
+  ],
+  "path": "Courses > History > Modern European History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#History"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Sanskrit",
+  "name": "Sanskrit",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Sanskrit"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Sanskrit",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Thai",
+  "name": "Thai",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Thai"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Thai",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Vietnamese",
+  "name": "Vietnamese",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies",
+    "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Vietnamese"
+   ]
+  ],
+  "path": "Courses > Asian Studies > Vietnamese",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_cornell.owl#Asian_Studies"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ }
+]

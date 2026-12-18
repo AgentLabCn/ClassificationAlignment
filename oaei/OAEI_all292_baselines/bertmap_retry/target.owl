@@ -1,0 +1,1244 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:ns1="http://www.w3.org/2002/07/owl#" xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <ns1:Ontology rdf:about="http://www.semanticweb.org/ontologies/2014/8/Ontology1411126815153.owl" />
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food/Fruits">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food"><ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fruits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Deli">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers"><ns2:label>Crackers</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Deli</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Chocolate_Gifts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts"><ns2:label>Gourmet Gifts</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chocolate Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pudding_&amp;_Gelantine/Pudding">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pudding_&amp;_Gelantine"><ns2:label>Pudding &amp; Gelantine</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pudding</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Saltines">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers"><ns2:label>Crackers</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Saltines</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Brittle">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Brittle</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://www.w3.org/2002/07/owl#Thing" />
+    </ns2:subClassOf>
+  <ns2:label>Breakfast Foods</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Salsas,_Dips_&amp;_Spreads">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Salsas, Dips &amp; Spreads</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coffee">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Beverages"><ns2:label>Beverages</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Coffee</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals/Gold_Cereal">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals"><ns2:label>Cereals</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Gold Cereal</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Active_Dry_Yeasts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts"><ns2:label>Leaveners &amp; Yeasts</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Active Dry Yeasts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Cheese_Gifts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts"><ns2:label>Gourmet Gifts</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Cheese Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Gourmet Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Ginger_Snaps">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies"><ns2:label>Cookies</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Ginger Snaps</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Almond">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals"><ns2:label>Flours &amp; Meals</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Almond</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants/Fresh_Centerpieces">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants"><ns2:label>Fresh Flowers &amp; Live Indoor Plants</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fresh Centerpieces</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks/Bacon">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks"><ns2:label>Fruits, Nuts &amp; Snacks</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Bacon</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Polenta_Meal">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals"><ns2:label>Flours &amp; Meals</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Polenta Meal</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Caramels">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Caramels</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Wasabi">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes"><ns2:label>Condiments, Pickles &amp; Relishes</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Wasabi</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Dessert_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Dessert Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Oils,_Vinegars_&amp;_Sprays/Vinegars">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Oils,_Vinegars_&amp;_Sprays"><ns2:label>Cooking Oils, Vinegars &amp; Sprays</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Vinegars</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Oils,_Vinegars_&amp;_Sprays">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Cooking Oils, Vinegars &amp; Sprays</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Oat_Flour">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals"><ns2:label>Flours &amp; Meals</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Oat Flour</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Snack_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Snack Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Meal_Replacement_Drinks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Meal Replacement Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Trail_Mix">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Trail Mix</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Meat_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Meat Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Wine</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Oils,_Vinegars_&amp;_Sprays/Oils">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Oils,_Vinegars_&amp;_Sprays" />
+  <ns2:label>Oils</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes/Pie_Crusts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes"><ns2:label>Baking Mixes</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pie Crusts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings/Seasoned_Coatings">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings"><ns2:label>Breadcrumbs &amp; Seasoned Coatings</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Seasoned Coatings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods"><ns2:label>Canned, Dry &amp; Packaged Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Condiments, Pickles &amp; Relishes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Water/Seltzer_&amp;_Tonic_Water">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Water"><ns2:label>Water</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Seltzer &amp; Tonic Water</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Chocolates,_Carob_&amp;_Cocoa/Carob">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Chocolates,_Carob_&amp;_Cocoa"><ns2:label>Baking Chocolates, Carob &amp; Cocoa</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Carob</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners/Simple_Syrup">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners"><ns2:label>Syrup, Sugars &amp; Sweeteners</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Simple Syrup</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods"><ns2:label>Canned, Dry &amp; Packaged Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Sauces, Gravies &amp; Marinades</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods"><ns2:label>Canned, Dry &amp; Packaged Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Jams, Jellies &amp; Sweet Spreads</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Powdered_Eggs">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Powdered Eggs</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Cashews">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds"><ns2:label>Nuts, Seeds</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Cashews</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps/Potato">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps"><ns2:label>Chips &amp; Crisps</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Potato</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants/Fresh_Cut_Flowers">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants"><ns2:label>Fresh Flowers &amp; Live Indoor Plants</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fresh Cut Flowers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Canned, Dry &amp; Packaged Foods</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chips &amp; Crisps</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Assortments_&amp;_Samplers">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers"><ns2:label>Crackers</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Assortments &amp; Samplers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Macadmia_Nuts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds"><ns2:label>Nuts, Seeds</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Macadmia Nuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Toaster_Pastries">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods" />
+  <ns2:label>Toaster Pastries</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Baking Mixes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pork_Rinds">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pork Rinds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Baker's_Ammonia">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts"><ns2:label>Leaveners &amp; Yeasts</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Baker's Ammonia</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Coffee_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Coffee Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Dried_Fruit_&amp;_Raisins">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Dried Fruit &amp; Raisins</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks/Nuts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks"><ns2:label>Fruits, Nuts &amp; Snacks</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Nuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pudding_&amp;_Gelantine/Pectin">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pudding_&amp;_Gelantine"><ns2:label>Pudding &amp; Gelantine</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pectin</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings/Breadcrumps">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings"><ns2:label>Breadcrumbs &amp; Seasoned Coatings</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Breadcrumps</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Oils,_Vinegars_&amp;_Salad_Dressings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods" />
+  <ns2:label>Oils, Vinegars &amp; Salad Dressings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes/Breads">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes" />
+  <ns2:label>Breads</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads/Fruit_Butters">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads" />
+  <ns2:label>Fruit Butters</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Sports_Drinks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Sports Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Cookies</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Hard_Candy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Hard Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Breadsticks">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Breadsticks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pudding_&amp;_Gelantine">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pudding &amp; Gelantine</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Fruit_Leather">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fruit Leather</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/Mixed_Packs">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>Mixed Packs</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Oyster">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers"><ns2:label>Crackers</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Oyster</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food/Meat_Substitutes">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food"><ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Meat Substitutes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants/Fresh_Wreathes">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants"><ns2:label>Fresh Flowers &amp; Live Indoor Plants</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fresh Wreathes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Cocktail_Sauce">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Cocktail Sauce</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps/Vegetables">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps" />
+  <ns2:label>Vegetables</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Suckers_&amp;_Lollipops">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Suckers &amp; Lollipops</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners/Maple_Syrup">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners"><ns2:label>Syrup, Sugars &amp; Sweeteners</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Maple Syrup</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods" />
+  <ns2:label>Packaged Meals &amp; Side Dishes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Chewing_Gum">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chewing Gum</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Mayonnaise">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Mayonnaise</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads/Hazelnut_Spread">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads" />
+  <ns2:label>Hazelnut Spread</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Sugar">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Sugar</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice/Beans_">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice"><ns2:label>Dried Beans, Grains &amp; Rice</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Potash_Baking_Ingredient">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts"><ns2:label>Leaveners &amp; Yeasts</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Potash Baking Ingredient</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Asian_Dishes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Asian Dishes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Assortments">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Assortments</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Sour_Candy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Sour Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Flours &amp; Meals</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Extracts_&amp;_Flavoring">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Extracts &amp; Flavoring</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Soft_Drinks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Soft Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food/Soups,_Stews_&amp;_Chili">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food"><ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Soups, Stews &amp; Chili</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Chocolates,_Carob_&amp;_Cocoa/Chocolates">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Chocolates,_Carob_&amp;_Cocoa"><ns2:label>Baking Chocolates, Carob &amp; Cocoa</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chocolates</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Peanut_Butter">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Peanut Butter</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads/Jams_&amp;_Preserves_Gifts_">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads" />
+  <ns2:label>Jams &amp; Preserves Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations/Sprinkles_&amp;_Glitters">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations"><ns2:label>Frosting, Icing &amp; Decorations</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Sprinkles &amp; Glitters</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/Sparkling">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>Sparkling</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners/Agave_Nectar_&amp;_Syrup">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners"><ns2:label>Syrup, Sugars &amp; Sweeteners</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Agave Nectar &amp; Syrup</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pudding_&amp;_Gelantine/Gelantine">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Pudding_&amp;_Gelantine" />
+  <ns2:label>Gelantine</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants/Fresh_Sprays">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants"><ns2:label>Fresh Flowers &amp; Live Indoor Plants</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fresh Sprays</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks/Pretzels_">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks"><ns2:label>Fruits, Nuts &amp; Snacks</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pretzels</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings/Pepper_&amp;_Peppercorns">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings"><ns2:label>Herbs, Spices &amp; Seasonings</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pepper &amp; Peppercorns</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Popcorn/Unpopped">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Popcorn"><ns2:label>Popcorn</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Unpopped</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Hot_Cocoa">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Hot Cocoa</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Rice_Dishes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Rice Dishes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Pizzelles">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Pizzelles</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Nuts, Seeds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Sunflower_Seeds">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Sunflower Seeds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Nut_Clusters">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Nut Clusters</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Tea</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Popcorn/Popped">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Popcorn"><ns2:label>Popcorn</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Popped</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations/Decorating_Kits">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations"><ns2:label>Frosting, Icing &amp; Decorations</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Decorating Kits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Pistachio_Nuts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Pistachio Nuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants/Live_Indoor_Plants">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants"><ns2:label>Fresh Flowers &amp; Live Indoor Plants</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Live Indoor Plants</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Animal_Shaped">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers"><ns2:label>Crackers</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Animal Shaped</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Peanuts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Peanuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Tartar_Sauce">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Tartar Sauce</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Breakfast_&amp;_Cereal_Bars">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods" />
+  <ns2:label>Breakfast &amp; Cereal Bars</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice/Lentils">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice"><ns2:label>Dried Beans, Grains &amp; Rice</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Lentils</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/Mead">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>Mead</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coffee/Instant_Coffee">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Coffee" />
+  <ns2:label>Instant Coffee</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Wheat">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers"><ns2:label>Crackers</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Wheat</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Crackers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Ketchup">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Ketchup</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Dessert_Syrups_&amp;_Sauces/Flavoring_Syrups">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Dessert_Syrups_&amp;_Sauces"><ns2:label>Dessert Syrups &amp; Sauces</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Flavoring Syrups</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Water">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Water</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Bread_Machine_Yeasts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts"><ns2:label>Leaveners &amp; Yeasts</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Bread Machine Yeasts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Popcorn/Microwave">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Popcorn"><ns2:label>Popcorn</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Microwave</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings/Spices_Gifts_">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings"><ns2:label>Herbs, Spices &amp; Seasonings</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Spices Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Lard_&amp;_Shortening">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Lard &amp; Shortening</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Oolong">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Oolong</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads/Nut_Butters">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads" />
+  <ns2:label>Nut Butters</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Jelly_Beans">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Jelly Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Salad_Toppings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Salad Toppings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps/Tortilla">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps" />
+  <ns2:label>Tortilla</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks/Potato_Chips">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks"><ns2:label>Fruits, Nuts &amp; Snacks</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Potato Chips</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Gummy_Candy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Gummy Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Chia_Seeds">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Chia Seeds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Fruit_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Fruit Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Protein_Drinks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Protein Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Ginger_Candy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Ginger Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Food_Coloring">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Food Coloring</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Chocolate_Chip">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Chocolate Chip</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals/Granola">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals"><ns2:label>Cereals</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Granola</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads/Jams,_Jellies_&amp;_Preserves">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads" />
+  <ns2:label>Jams, Jellies &amp; Preserves</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Ladyfingers">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Ladyfingers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Capers">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Capers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Herbal">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Herbal</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Horseradish">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Horseradish</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Baking_Soda">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts"><ns2:label>Leaveners &amp; Yeasts</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Baking Soda</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Mixed_Wine_Packs">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Mixed Wine Packs</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Fresh_Flowers_&amp;_Live_Indoor_Plants">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Fresh Flowers &amp; Live Indoor Plants</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Breakfast_&amp;_Cereal_Bars/Cereal">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods/Breakfast_&amp;_Cereal_Bars" />
+  <ns2:label>Cereal</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food/Stocks,_Broths_&amp;_Bouillon">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food"><ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Stocks, Broths &amp; Bouillon</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Fortune">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Fortune</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Chocolate_Truffels">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chocolate Truffels</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Tea_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Tea Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes/Powdered_Milk">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes"><ns2:label>Powdered Drink Mixes</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Powdered Milk</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Dessert_Syrups_&amp;_Sauces/Caramel">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Dessert_Syrups_&amp;_Sauces"><ns2:label>Dessert Syrups &amp; Sauces</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Caramel</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Granola_&amp;_Trail_Mix">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Granola &amp; Trail Mix</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals/Grits">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals"><ns2:label>Cereals</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Grits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coffee/Unroasted_Beans">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Coffee" />
+  <ns2:label>Unroasted Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes/Chocolate_Drink_Mixes">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes"><ns2:label>Powdered Drink Mixes</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chocolate Drink Mixes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks/Espresso_Beans">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks"><ns2:label>Fruits, Nuts &amp; Snacks</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Espresso Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Wasabi_Peas">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Wasabi Peas</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes/Muffins">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes" />
+  <ns2:label>Muffins</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Leaveners &amp; Yeasts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Tea_Gifts_">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Tea Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods" />
+  <ns2:label>Herbs, Spices &amp; Seasonings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades/Sauces">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades" />
+  <ns2:label>Sauces</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Oils,_Vinegars_&amp;_Sprays/Non-Stick_Cooking_Oil_Sprays">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Oils,_Vinegars_&amp;_Sprays" />
+  <ns2:label>Non Stick Cooking Oil Sprays</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food/Meat_&amp;_Seafood">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food"><ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Meat &amp; Seafood</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Taffy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Taffy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods" />
+  <ns2:label>Dried Beans, Grains &amp; Rice</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Oat_Bran">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals" />
+  <ns2:label>Oat Bran</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks/Fruits_">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks"><ns2:label>Fruits, Nuts &amp; Snacks</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fruits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Indian_Dishes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Indian Dishes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Walnuts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Walnuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Soda_Syrups">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Soda Syrups</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings/Mixed_Spices_&amp;_Seasonings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings" />
+  <ns2:label>Mixed Spices &amp; Seasonings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Yeast_Starters">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts" />
+  <ns2:label>Yeast Starters</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Rice_Flour">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals" />
+  <ns2:label>Rice Flour</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Chocolates,_Carob_&amp;_Cocoa">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Baking Chocolates, Carob &amp; Cocoa</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Sugar_Substitutes">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Sugar Substitutes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps/Soy">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps" />
+  <ns2:label>Soy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Mints">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Mints</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Mexican_Dinner_Kits">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Mexican Dinner Kits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Dessert_Syrups_&amp;_Sauces">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking"><ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Dessert Syrups &amp; Sauces</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Graham_Crackers">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Crackers" />
+  <ns2:label>Graham Crackers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Jams_&amp;_Preserves_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Jams &amp; Preserves Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Cooking &amp; Baking</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes/Instant_Breakfast_Drinks_">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes"><ns2:label>Powdered Drink Mixes</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Instant Breakfast Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/White">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>White</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Green">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Green</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes/Soft_Drink_Mixes">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes"><ns2:label>Powdered Drink Mixes</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Soft Drink Mixes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Shortbread">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Shortbread</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Barley_Flour">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals" />
+  <ns2:label>Barley Flour</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Juices">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Juices</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Butter">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Butter</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Millet">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals" />
+  <ns2:label>Millet</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Juices/Fruit_Juice">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Juices" />
+  <ns2:label>Fruit Juice</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Rice_Cakes,_Chips_&amp;_Crackers">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Rice Cakes, Chips &amp; Crackers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings/Salt_&amp;_Salt_Substitutes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings" />
+  <ns2:label>Salt &amp; Salt Substitutes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Hazelnuts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Hazelnuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food/Beans">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food"><ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/Red">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>Red</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Pickled_Vegetables">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Pickled Vegetables</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Frosting, Icing &amp; Decorations</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Olives">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Olives</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Pretzels">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods"><ns2:label>Snack Foods</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Pretzels</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Nut">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Nut</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Condensed_&amp;_Powdered_Milk">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Condensed &amp; Powdered Milk</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Breakfast_&amp;_Cereal_Bars/Granola,_Trail_Mix">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods/Breakfast_&amp;_Cereal_Bars" />
+  <ns2:label>Granola, Trail Mix</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Flatbread">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Crackers" />
+  <ns2:label>Flatbread</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Coconut_Flakes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Coconut Flakes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coffee/Ground_Coffee">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Coffee" />
+  <ns2:label>Ground Coffee</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coffee/Single-Serve_Cups">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Coffee" />
+  <ns2:label>Single Serve Cups</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads/Marmalades">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads" />
+  <ns2:label>Marmalades</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Flavoring_Syrup">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Flavoring Syrup</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Snack Foods</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Ice_Cream_Cones_&amp;_Toppings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods" />
+  <ns2:label>Ice Cream Cones &amp; Toppings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Juices/Vegetable_Juice">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Juices" />
+  <ns2:label>Vegetable Juice</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruit_Candy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fruit Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Almonds">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Almonds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice/Peas">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice" />
+  <ns2:label>Peas</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/Fruit">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>Fruit</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners/Molasses">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners"><ns2:label>Syrup, Sugars &amp; Sweeteners</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Molasses</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Puffed_Snacks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods" />
+  <ns2:label>Puffed Snacks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Relishes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Relishes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coconut_Water">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Coconut Water</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food/Sloppy_Joe_Mix">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food"><ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Sloppy Joe Mix</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Baker's_Yeast">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts" />
+  <ns2:label>Baker's Yeast</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations/Dusting_Powders">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations" />
+  <ns2:label>Dusting Powders</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/Dessert">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>Dessert</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coffee/Whole_Beans">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Coffee" />
+  <ns2:label>Whole Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Party_Mix">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods" />
+  <ns2:label>Party Mix</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Chai">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Chai</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Halva">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Halva</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes/Brownies">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes" />
+  <ns2:label>Brownies</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps/Corn">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps" />
+  <ns2:label>Corn</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Wheat_Flours_&amp;_Meals">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals" />
+  <ns2:label>Wheat Flours &amp; Meals</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings/Single_Herbs_&amp;_Spices">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Herbs,_Spices_&amp;_Seasonings" />
+  <ns2:label>Single Herbs &amp; Spices</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Fruit_Snacks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods" />
+  <ns2:label>Fruit Snacks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Cooking_Wine">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Cooking Wine</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Candy_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Candy Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps/Pita">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Chips_&amp;_Crisps" />
+  <ns2:label>Pita</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Pumpkin_Nuts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Pumpkin Nuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Energy_Drinks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Energy Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Licorice">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Licorice</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Potatoes_&amp;_Stuffings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Potatoes &amp; Stuffings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Powdered_Drink_Mixes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Powdered Drink Mixes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Pickled_Eggs">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Pickled Eggs</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Assortments_&amp;_Sampler">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Assortments &amp; Sampler</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Thickeners">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Thickeners</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Coffee/Coffee_Substitutes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Coffee" />
+  <ns2:label>Coffee Substitutes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations/Cake_Toppers">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations" />
+  <ns2:label>Cake Toppers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Tea_Samplers">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Tea Samplers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Rooibos">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Rooibos</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals/Oatmeal">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals"><ns2:label>Cereals</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Oatmeal</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Wafers">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Wafers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings/Panko">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings"><ns2:label>Breadcrumbs &amp; Seasoned Coatings</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Panko</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Syrup, Sugars &amp; Sweeteners</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fruits,_Nuts_&amp;_Snacks">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fruits, Nuts &amp; Snacks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Breadcrumbs &amp; Seasoned Coatings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/Black">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>Black</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Salsas,_Dips_&amp;_Spreads/Salsas">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Salsas,_Dips_&amp;_Spreads" />
+  <ns2:label>Salsas</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Chocolate">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Chocolate</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Dried_Seaweed_&amp;_Nori">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Dried Seaweed &amp; Nori</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Juices/Ciders">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Juices" />
+  <ns2:label>Ciders</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Mustard">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Mustard</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Pasta_Salad_Kits">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Pasta Salad Kits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Pasta_&amp;_Noodle_Dinner_Kits">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Pasta &amp; Noodle Dinner Kits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Popcorn">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods" />
+  <ns2:label>Popcorn</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Pumpkin_Seeds">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Pumpkin Seeds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Canned_&amp;_Jarred_Food">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods" />
+  <ns2:label>Canned &amp; Jarred Food</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Breakfast_&amp;_Cereal_Bars/Energy_&amp;_Nutritional">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods/Breakfast_&amp;_Cereal_Bars" />
+  <ns2:label>Energy &amp; Nutritional</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Bagel_Chips">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Crackers" />
+  <ns2:label>Bagel Chips</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Pie_&amp;_Pastry_Fillings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Pie &amp; Pastry Fillings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Iced_Tea_&amp;_Lemonade">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Iced Tea &amp; Lemonade</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Carbanzo">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals" />
+  <ns2:label>Carbanzo</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Sandwich_Spreads">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Sandwich Spreads</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Juices/Smoothies">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Juices" />
+  <ns2:label>Smoothies</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Marshmallows">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate"><ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Marshmallows</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations/Frostings_&amp;_Icings">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Frosting,_Icing_&amp;_Decorations" />
+  <ns2:label>Frostings &amp; Icings</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Pickles">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Pickles</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Biscotti">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Biscotti</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades/Glazes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades" />
+  <ns2:label>Glazes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Chocolates,_Carob_&amp;_Cocoa/Cocoa">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Chocolates,_Carob_&amp;_Cocoa" />
+  <ns2:label>Cocoa</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Jerky_&amp;_Dried_Meats">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods" />
+  <ns2:label>Jerky &amp; Dried Meats</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Chile_Verde">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Chile Verde</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Candy &amp; Chocolate</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Pudding_&amp;_Gelatin">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Pudding &amp; Gelatin</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Marzipan_&amp;_Almond_Paste">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Marzipan &amp; Almond Paste</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Salsas,_Dips_&amp;_Spreads/Dips_&amp;_Spreads">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Salsas,_Dips_&amp;_Spreads" />
+  <ns2:label>Dips &amp; Spreads</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Tea/White_">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Tea" />
+  <ns2:label>White</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals/Buckwheat">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Flours_&amp;_Meals" />
+  <ns2:label>Buckwheat</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Meringues">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Meringues</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades/Gravies">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades" />
+  <ns2:label>Gravies</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners/Honey">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners" />
+  <ns2:label>Honey</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Toffee">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Candy_&amp;_Chocolate" />
+  <ns2:label>Toffee</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Nuts_&amp;_Seeds">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Nuts &amp; Seeds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Candy_&amp;_Chocolate_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Candy_&amp;_Chocolate" />
+  <ns2:label>Candy &amp; Chocolate Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Fudge">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Candy_&amp;_Chocolate" />
+  <ns2:label>Fudge</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice/Grains_&amp;_Rice">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Dried_Beans,_Grains_&amp;_Rice" />
+  <ns2:label>Grains &amp; Rice</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Chutneys">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Chutneys</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes/Biscuits">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes" />
+  <ns2:label>Biscuits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods" />
+  <ns2:label>Cereals</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Mixed_Nuts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Mixed Nuts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Spices_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Spices Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Steak_Sauce">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Steak Sauce</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Water/Sparkling_&amp;_Mineral_Water">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Water" />
+  <ns2:label>Sparkling &amp; Mineral Water</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Sandwich">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Crackers" />
+  <ns2:label>Sandwich</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Pasta_&amp;_Noodles">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods" />
+  <ns2:label>Pasta &amp; Noodles</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings/Tempura">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Breadcrumbs_&amp;_Seasoned_Coatings" />
+  <ns2:label>Tempura</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Juices/Sparkling_Juice">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Juices" />
+  <ns2:label>Sparkling Juice</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Doughs,_Shells_&amp;_Crusts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking" />
+  <ns2:label>Doughs, Shells &amp; Crusts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Seafood_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Seafood Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Crackers/Matzo">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Crackers" />
+  <ns2:label>Matzo</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades/Hot_Sauces">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades" />
+  <ns2:label>Hot Sauces</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes/Pancakes_&amp;_Waffles">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes" />
+  <ns2:label>Pancakes &amp; Waffles</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Instant_Breakfast_Drinks">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods" />
+  <ns2:label>Instant Breakfast Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds/Pecans">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Nuts,_Seeds" />
+  <ns2:label>Pecans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Cookies/Snickerdoodles">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods/Cookies" />
+  <ns2:label>Snickerdoodles</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Candy_&amp;_Chocolate/Bars">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Candy_&amp;_Chocolate" />
+  <ns2:label>Bars</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes/Cakes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Baking_Mixes" />
+  <ns2:label>Cakes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads/Marshmallow_Spread">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Jams,_Jellies_&amp;_Sweet_Spreads" />
+  <ns2:label>Marshmallow Spread</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades/Marinades_&amp;_Seasoning_Mixes">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Sauces,_Gravies_&amp;_Marinades" />
+  <ns2:label>Marinades &amp; Seasoning Mixes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Gourmet_Gifts/Sauces_Gifts">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Gourmet_Gifts" />
+  <ns2:label>Sauces Gifts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners/Sugars">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Syrup,_Sugars_&amp;_Sweeteners" />
+  <ns2:label>Sugars</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes/Worcestershire_Sauce">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Condiments,_Pickles_&amp;_Relishes" />
+  <ns2:label>Worcestershire Sauce</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts/Baking_Powder">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Cooking_&amp;_Baking/Leaveners_&amp;_Yeasts" />
+  <ns2:label>Baking Powder</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Water/Flavored_&amp;_Enhanced_Water">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages/Water" />
+  <ns2:label>Flavored &amp; Enhanced Water</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Breakfast_Foods/Cereals/Muesli">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Breakfast_Foods/Cereals" />
+  <ns2:label>Muesli</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Beverages/Cocktail_Mixers">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Beverages" />
+  <ns2:label>Cocktail Mixers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Macaroni_&amp;_Cheese">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Macaroni &amp; Cheese</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes/Pizza_Kits">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Canned,_Dry_&amp;_Packaged_Foods/Packaged_Meals_&amp;_Side_Dishes" />
+  <ns2:label>Pizza Kits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Wine/Rosé">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Wine" />
+  <ns2:label>Rosé</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://ebayGroceries.com/Snack_Foods/Applesauce_&amp;_Fruit_Cups">
+    <ns2:subClassOf rdf:resource="http://ebayGroceries.com/Snack_Foods" />
+  <ns2:label>Applesauce &amp; Fruit Cups</ns2:label></ns1:Class>
+</rdf:RDF>

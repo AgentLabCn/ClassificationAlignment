@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:ns1="http://www.w3.org/2002/07/owl#" xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <ns1:Ontology rdf:about="http://www.semanticweb.org/ontologies/2014/8/Ontology1411125904016.owl" />
+  <ns1:Class rdf:about="http://amazonGroceries.com/Bread">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://www.w3.org/2002/07/owl#Thing" />
+    </ns2:subClassOf>
+  <ns2:label>Bread</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Baking_Chips"><ns2:label>Baking Chips</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Coffee">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Coffee</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Drink_Mixes">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Drink Mixes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Seasonal_Candy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate"><ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Seasonal Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Licorice">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate"><ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Licorice</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Water_Flavor_Enhancers">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Water Flavor Enhancers</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Chewing_Gum">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate"><ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chewing Gum</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Coconut_Water">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Coconut Water</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Cereals_&amp;_Breakfast_Food">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Cereals &amp; Breakfast Food</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Candy_Ingredients">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate"><ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Candy Ingredients</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Coffee/Ground_Coffee">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Coffee" />
+  <ns2:label>Ground Coffee</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Fudge">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate"><ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Fudge</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Water">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Water</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Meat,_Poultry_&amp;_Seafood">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Meat, Poultry &amp; Seafood</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Chewy_Candy">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate"><ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Chewy Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/International_Food">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>International Food</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Sugar_Free_Candy_&amp;_Chocolate">
+    <ns2:subClassOf>
+      <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate"><ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+    </ns2:subClassOf>
+  <ns2:label>Sugar Free Candy &amp; Chocolate</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Candy, Gum &amp; Chocolate</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Coffee_&amp;_Soda_Syrups">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Coffee &amp; Soda Syrups</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Mushrooms_&amp;_Truffles">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Mushrooms &amp; Truffles</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Jams,_Jellies_&amp;_Preserves">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Jams, Jellies &amp; Preserves</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Vegetables">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Vegetables</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Spices,_Seasonings_&amp;_Extracts">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Spices, Seasonings &amp; Extracts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Milk_&amp;_Non-Dairy_Milks">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Milk &amp; Non Dairy Milks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Coffee/Flavored_Coffee">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Coffee" />
+  <ns2:label>Flavored Coffee</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Cookies_&amp;_Biscotti">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Cookies &amp; Biscotti</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Wine">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Wine</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Beer_&amp;_Wine_Making">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Beer &amp; Wine Making</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Food_Coupons">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Food Coupons</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Grains_&amp;_Pasta">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Grains &amp; Pasta</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Condiments">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Condiments</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Fruit_Juices">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Fruit Juices</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Oils">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Oils</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Snack_Foods">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Snack Foods</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Chocolate">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Chocolate</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Buffalo,_Beef_&amp;_Turkey_Jerky">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Buffalo, Beef &amp; Turkey Jerky</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Tea">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Tea</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Soups_&amp;_Stews">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Soups &amp; Stews</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Baking_Mixes">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Baking Mixes</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Trail_Mix">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Trail Mix</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Cheese">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Cheese</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Fondant_&amp;_Gum_Paste">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Fondant &amp; Gum Paste</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Jelly_Beans">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Jelly Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Desserts">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Desserts</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Fake_Food">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Fake Food</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Sauces">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Sauces</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Coffee/Coffee_Beans">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Coffee" />
+  <ns2:label>Coffee Beans</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Fruits">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Fruits</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Soft_Drinks">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Soft Drinks</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Gummy_Candy">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Gummy Candy</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Hard_Candy_&amp;_Lollipops">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Hard Candy &amp; Lollipops</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Chocolate_Covered_Fruit">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Chocolate Covered Fruit</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Nuts_&amp;_Seeds">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Nuts &amp; Seeds</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Honey_&amp;_Syrup_&amp;_Sweeteners">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Honey &amp; Syrup &amp; Sweeteners</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate/Mints">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Candy,_Gum_&amp;_Chocolate" />
+  <ns2:label>Mints</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Baking_Chocolate">
+    <ns2:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing" />
+  <ns2:label>Baking Chocolate</ns2:label></ns1:Class>
+  <ns1:Class rdf:about="http://amazonGroceries.com/Coffee/Coffee_Pods_&amp;_K-Cups">
+    <ns2:subClassOf rdf:resource="http://amazonGroceries.com/Coffee" />
+  <ns2:label>Coffee Pods &amp; K Cups</ns2:label></ns1:Class>
+</rdf:RDF>

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+runs/
+result/
+*.sqlite
+*.log
+.DS_Store
+# local renamed copies of the public taxonomy files expected by the food runners
+**/data/GPC.json
+**/data/GB.json

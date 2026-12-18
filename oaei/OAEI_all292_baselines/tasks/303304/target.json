@@ -1,0 +1,803 @@
+[
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic",
+  "name": "Academic",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic"
+   ]
+  ],
+  "path": "Entry > Academic",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A Master's or PhD thesis."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Article",
+  "name": "Article",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part",
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Article"
+   ],
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Article"
+   ]
+  ],
+  "path": "Entry > Part > Article || Entry > Published > Article",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "An article from a journal or magazine."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book",
+  "name": "Book",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite",
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book"
+   ],
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book"
+   ]
+  ],
+  "path": "Entry > Book > Book || Entry > Published > Book",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A single book that may be a monography or a collection of written texts."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#BookPart",
+  "name": "BookPart",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part",
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#BookPart"
+   ],
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#BookPart"
+   ]
+  ],
+  "path": "Entry > Part > BookPart || Entry > Published > BookPart",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "May be a chapter (or section or whatever), a range of pages or a part of a book having its own title."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Booklet",
+  "name": "Booklet",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Booklet"
+   ]
+  ],
+  "path": "Entry > Informal > Booklet",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A work that is printed and bound, but without a named publisher or sponsoring institution."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter",
+  "name": "Chapter",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter"
+   ]
+  ],
+  "path": "Chapter",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Collection",
+  "name": "Collection",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Collection"
+   ],
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Collection"
+   ]
+  ],
+  "path": "Entry > Book > Book > Collection || Entry > Published > Book > Collection",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A book that is collection of texts or articles."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite",
+  "name": "Book",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite"
+   ]
+  ],
+  "path": "Entry > Book",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A work that may be composed of several parts or chapter. May be a monography, a collection or a proceedings."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Date",
+  "name": "Date",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Date"
+   ]
+  ],
+  "path": "Date",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Date"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "Date of a day, month or year."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#DateWithMonth",
+  "name": "Date",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Date"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Date",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#DateWithMonth"
+   ]
+  ],
+  "path": "Date > Date",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Date"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "Date of a day, month or year."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Deliverable",
+  "name": "Conference",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Deliverable"
+   ]
+  ],
+  "path": "Entry > Informal > Conference",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "TROUVER UNE DESCRIPTION POUR CA."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+  "name": "Entry",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+   ]
+  ],
+  "path": "Entry",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "Base class for all entries"
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#InBook",
+  "name": "InBook",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#InBook"
+   ]
+  ],
+  "path": "Chapter > InBook",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "May be a chapter (or section or whatever) and/or a range of pages."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#InCollection",
+  "name": "Incollection",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#InCollection"
+   ]
+  ],
+  "path": "Chapter > Incollection",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Chapter"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A part of a book having its own title."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#InProceedings",
+  "name": "InProceedings",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#InProceedings"
+   ]
+  ],
+  "path": "Entry > Part > InProceedings",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "An article in a conference proceedings."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+  "name": "Informal",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+   ]
+  ],
+  "path": "Entry > Informal",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A document that that was informally published or not published."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Institution",
+  "name": "Institution",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Institution"
+   ]
+  ],
+  "path": "Institution",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Institution"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "An institution."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Journal",
+  "name": "Journal",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Journal"
+   ]
+  ],
+  "path": "Journal",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Journal"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "A journal."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#LectureNotes",
+  "name": "LectureNotes",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic",
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#LectureNotes"
+   ],
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#LectureNotes"
+   ]
+  ],
+  "path": "Entry > Academic > LectureNotes || Entry > Informal > LectureNotes",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "Lecture notes."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Manual",
+  "name": "Manual",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Manual"
+   ]
+  ],
+  "path": "Entry > Informal > Manual",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "Technical documentation."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#MastersThesis",
+  "name": "MastersThesis",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Thesis"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Thesis",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#MastersThesis"
+   ]
+  ],
+  "path": "Entry > Academic > Thesis > MastersThesis",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A Master's thesis."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Misc",
+  "name": "Misc",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Misc"
+   ]
+  ],
+  "path": "Entry > Informal > Misc",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "Use this type when nothing else fits."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Monography",
+  "name": "Monography",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Monography"
+   ],
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Book",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Monography"
+   ]
+  ],
+  "path": "Entry > Book > Book > Monography || Entry > Published > Book > Monography",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A book that is a single entity, as opposed to a collection."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#MotionPicture",
+  "name": "MotionPicture",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#MotionPicture"
+   ]
+  ],
+  "path": "Entry > MotionPicture",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A film/movie/motion picture."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Organization",
+  "name": "Organization",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Organization"
+   ]
+  ],
+  "path": "Organization",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Organization"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "An organization."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#PageRange",
+  "name": "PageRange",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#PageRange"
+   ]
+  ],
+  "path": "PageRange",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#PageRange"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "A range of pages."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part",
+  "name": "Part",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Part"
+   ]
+  ],
+  "path": "Entry > Part",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A part of something (either Book or Proceedings)."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Person",
+  "name": "Person",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Person"
+   ]
+  ],
+  "path": "Person",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Person"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "A person."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#PhdThesis",
+  "name": "PhdThesis",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Thesis"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Thesis",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#PhdThesis"
+   ]
+  ],
+  "path": "Entry > Academic > Thesis > PhdThesis",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A PhD thesis."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Proceedings",
+  "name": "Proceedings",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Composite",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Proceedings"
+   ]
+  ],
+  "path": "Entry > Book > Proceedings",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A proceedings may be implicitly defined with an inproceedings. The proceedings of a conference."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published",
+  "name": "Published",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Published"
+   ]
+  ],
+  "path": "Entry > Published",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Publisher",
+  "name": "Publisher",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Publisher"
+   ]
+  ],
+  "path": "Publisher",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Publisher"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "A publisher."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#School",
+  "name": "School",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#School"
+   ]
+  ],
+  "path": "School",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#School"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "A school or university."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#TechReport",
+  "name": "TechReport",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#TechReport"
+   ]
+  ],
+  "path": "Entry > Informal > TechReport",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A report published by a school or other institution, usually numbered within a series."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Text",
+  "name": "Text",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Text"
+   ]
+  ],
+  "path": "Text",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Text"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": "A simple text with possibly other information such as language, etc. Domain for affiliation, type, edition, chapter, howpublished, number, copyright, contents, isbn, issn, langugage, lccn, price, size, location, url."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Thesis",
+  "name": "Thesis",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Academic",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Thesis"
+   ]
+  ],
+  "path": "Entry > Academic > Thesis",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A thesis (either Master or PhD)."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Title",
+  "name": "Title",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Text"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Text",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Title"
+   ]
+  ],
+  "path": "Text > Title",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Text"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A title."
+ },
+ {
+  "id": "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Unpublished",
+  "name": "Unpublished",
+  "parent_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal"
+  ],
+  "paths": [
+   [
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Informal",
+    "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Unpublished"
+   ]
+  ],
+  "path": "Entry > Informal > Unpublished",
+  "branch_ids": [
+   "http://oaei.ontologymatching.org/2009/benchmarks/304/onto.rdf#Entry"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": "A document having an author and title, but not formally published."
+ },
+ {
+  "id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#List",
+  "name": "List",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#List"
+   ]
+  ],
+  "path": "List",
+  "branch_ids": [
+   "http://www.w3.org/1999/02/22-rdf-syntax-ns#List"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ }
+]

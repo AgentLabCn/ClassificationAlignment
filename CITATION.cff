@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "ClassificationAlignment: Source Code and Benchmark for Semantic Alignment of Hierarchical Classification Systems"
+message: "If you use this software or benchmark, please cite it as below."
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Yihong
+  - family-names: Dong
+    given-names: Zuoji
+  - family-names: Zhang
+    given-names: Dan
+  - family-names: He
+    given-names: Zhou
+repository-code: "https://github.com/AgentLabCn/ClassificationAlignment"
+abstract: "Implementation of a tree-structure-guided three-stage LLM framework for aligning hierarchical classification systems, with baselines (B1-B7, LogMap, BERTMap, KROMA), a Chinese food classification alignment benchmark, prepared OAEI task files, and archived predictions."
+keywords:
+  - ontology matching
+  - classification system alignment
+  - large language models
+  - food classification
+  - benchmark
+license: MIT

@@ -1,0 +1,910 @@
+[
+ {
+  "id": "http://amazonGroceries.com/Baking_Chips",
+  "name": "Baking Chips",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Baking_Chips"
+  ],
+  "path": "Baking Chips",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Baking_Chips"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Baking_Chocolate",
+  "name": "Baking Chocolate",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Baking_Chocolate"
+  ],
+  "path": "Baking Chocolate",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Baking_Chocolate"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Baking_Mixes",
+  "name": "Baking Mixes",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Baking_Mixes"
+  ],
+  "path": "Baking Mixes",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Baking_Mixes"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Beer_&_Wine_Making",
+  "name": "Beer & Wine Making",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Beer_&_Wine_Making"
+  ],
+  "path": "Beer & Wine Making",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Beer_&_Wine_Making"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Bread",
+  "name": "Bread",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Bread"
+  ],
+  "path": "Bread",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Bread"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate",
+  "name": "Candy, Gum & Chocolate",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Buffalo,_Beef_&_Turkey_Jerky",
+  "name": "Buffalo, Beef & Turkey Jerky",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Buffalo, Beef & Turkey Jerky",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Candy_Ingredients",
+  "name": "Candy Ingredients",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Candy Ingredients",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Chewing_Gum",
+  "name": "Chewing Gum",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Chewing Gum",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Chewy_Candy",
+  "name": "Chewy Candy",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Chewy Candy",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Chocolate",
+  "name": "Chocolate",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Chocolate",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Chocolate_Covered_Fruit",
+  "name": "Chocolate Covered Fruit",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Chocolate Covered Fruit",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Fondant_&_Gum_Paste",
+  "name": "Fondant & Gum Paste",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Fondant & Gum Paste",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Fudge",
+  "name": "Fudge",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Fudge",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Gummy_Candy",
+  "name": "Gummy Candy",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Gummy Candy",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Hard_Candy_&_Lollipops",
+  "name": "Hard Candy & Lollipops",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Hard Candy & Lollipops",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Jelly_Beans",
+  "name": "Jelly Beans",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Jelly Beans",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Licorice",
+  "name": "Licorice",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Licorice",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Mints",
+  "name": "Mints",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Mints",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Seasonal_Candy",
+  "name": "Seasonal Candy",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Seasonal Candy",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Candy,_Gum_&_Chocolate/Sugar_Free_Candy_&_Chocolate",
+  "name": "Sugar Free Candy & Chocolate",
+  "parents": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "path": "Candy, Gum & Chocolate > Sugar Free Candy & Chocolate",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Candy,_Gum_&_Chocolate"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Cereals_&_Breakfast_Food",
+  "name": "Cereals & Breakfast Food",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Cereals_&_Breakfast_Food"
+  ],
+  "path": "Cereals & Breakfast Food",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Cereals_&_Breakfast_Food"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Cheese",
+  "name": "Cheese",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Cheese"
+  ],
+  "path": "Cheese",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Cheese"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Coconut_Water",
+  "name": "Coconut Water",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Coconut_Water"
+  ],
+  "path": "Coconut Water",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Coconut_Water"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Coffee",
+  "name": "Coffee",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "path": "Coffee",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Coffee/Coffee_Beans",
+  "name": "Coffee Beans",
+  "parents": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "path": "Coffee > Coffee Beans",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Coffee/Coffee_Pods_&_K-Cups",
+  "name": "Coffee Pods & K Cups",
+  "parents": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "path": "Coffee > Coffee Pods & K Cups",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Coffee/Flavored_Coffee",
+  "name": "Flavored Coffee",
+  "parents": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "path": "Coffee > Flavored Coffee",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Coffee/Ground_Coffee",
+  "name": "Ground Coffee",
+  "parents": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "roots": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "path": "Coffee > Ground Coffee",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Coffee"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Coffee_&_Soda_Syrups",
+  "name": "Coffee & Soda Syrups",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Coffee_&_Soda_Syrups"
+  ],
+  "path": "Coffee & Soda Syrups",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Coffee_&_Soda_Syrups"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Condiments",
+  "name": "Condiments",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Condiments"
+  ],
+  "path": "Condiments",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Condiments"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Cookies_&_Biscotti",
+  "name": "Cookies & Biscotti",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Cookies_&_Biscotti"
+  ],
+  "path": "Cookies & Biscotti",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Cookies_&_Biscotti"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Desserts",
+  "name": "Desserts",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Desserts"
+  ],
+  "path": "Desserts",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Desserts"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Drink_Mixes",
+  "name": "Drink Mixes",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Drink_Mixes"
+  ],
+  "path": "Drink Mixes",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Drink_Mixes"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Fake_Food",
+  "name": "Fake Food",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Fake_Food"
+  ],
+  "path": "Fake Food",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Fake_Food"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Food_Coupons",
+  "name": "Food Coupons",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Food_Coupons"
+  ],
+  "path": "Food Coupons",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Food_Coupons"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Fruit_Juices",
+  "name": "Fruit Juices",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Fruit_Juices"
+  ],
+  "path": "Fruit Juices",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Fruit_Juices"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Fruits",
+  "name": "Fruits",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Fruits"
+  ],
+  "path": "Fruits",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Fruits"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Grains_&_Pasta",
+  "name": "Grains & Pasta",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Grains_&_Pasta"
+  ],
+  "path": "Grains & Pasta",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Grains_&_Pasta"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Honey_&_Syrup_&_Sweeteners",
+  "name": "Honey & Syrup & Sweeteners",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Honey_&_Syrup_&_Sweeteners"
+  ],
+  "path": "Honey & Syrup & Sweeteners",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Honey_&_Syrup_&_Sweeteners"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/International_Food",
+  "name": "International Food",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/International_Food"
+  ],
+  "path": "International Food",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/International_Food"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Jams,_Jellies_&_Preserves",
+  "name": "Jams, Jellies & Preserves",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Jams,_Jellies_&_Preserves"
+  ],
+  "path": "Jams, Jellies & Preserves",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Jams,_Jellies_&_Preserves"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Meat,_Poultry_&_Seafood",
+  "name": "Meat, Poultry & Seafood",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Meat,_Poultry_&_Seafood"
+  ],
+  "path": "Meat, Poultry & Seafood",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Meat,_Poultry_&_Seafood"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Milk_&_Non-Dairy_Milks",
+  "name": "Milk & Non Dairy Milks",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Milk_&_Non-Dairy_Milks"
+  ],
+  "path": "Milk & Non Dairy Milks",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Milk_&_Non-Dairy_Milks"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Mushrooms_&_Truffles",
+  "name": "Mushrooms & Truffles",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Mushrooms_&_Truffles"
+  ],
+  "path": "Mushrooms & Truffles",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Mushrooms_&_Truffles"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Nuts_&_Seeds",
+  "name": "Nuts & Seeds",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Nuts_&_Seeds"
+  ],
+  "path": "Nuts & Seeds",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Nuts_&_Seeds"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Oils",
+  "name": "Oils",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Oils"
+  ],
+  "path": "Oils",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Oils"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Sauces",
+  "name": "Sauces",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Sauces"
+  ],
+  "path": "Sauces",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Sauces"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Snack_Foods",
+  "name": "Snack Foods",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Snack_Foods"
+  ],
+  "path": "Snack Foods",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Snack_Foods"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Soft_Drinks",
+  "name": "Soft Drinks",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Soft_Drinks"
+  ],
+  "path": "Soft Drinks",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Soft_Drinks"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Soups_&_Stews",
+  "name": "Soups & Stews",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Soups_&_Stews"
+  ],
+  "path": "Soups & Stews",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Soups_&_Stews"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Spices,_Seasonings_&_Extracts",
+  "name": "Spices, Seasonings & Extracts",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Spices,_Seasonings_&_Extracts"
+  ],
+  "path": "Spices, Seasonings & Extracts",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Spices,_Seasonings_&_Extracts"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Tea",
+  "name": "Tea",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Tea"
+  ],
+  "path": "Tea",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Tea"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Trail_Mix",
+  "name": "Trail Mix",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Trail_Mix"
+  ],
+  "path": "Trail Mix",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Trail_Mix"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Vegetables",
+  "name": "Vegetables",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Vegetables"
+  ],
+  "path": "Vegetables",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Vegetables"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Water",
+  "name": "Water",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Water"
+  ],
+  "path": "Water",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Water"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Water_Flavor_Enhancers",
+  "name": "Water Flavor Enhancers",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Water_Flavor_Enhancers"
+  ],
+  "path": "Water Flavor Enhancers",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Water_Flavor_Enhancers"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ },
+ {
+  "id": "http://amazonGroceries.com/Wine",
+  "name": "Wine",
+  "parents": [],
+  "roots": [
+   "http://amazonGroceries.com/Wine"
+  ],
+  "path": "Wine",
+  "desc": "",
+  "branch_ids": [
+   "http://amazonGroceries.com/Wine"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false
+ }
+]

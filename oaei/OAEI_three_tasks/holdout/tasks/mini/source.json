@@ -1,0 +1,834 @@
+[
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Ancient_and_Medieval_History_HSTAM",
+  "name": "Ancient and Medieval History HSTAM",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Ancient_and_Medieval_History_HSTAM"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > History > Ancient and Medieval History HSTAM",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+  "name": "Asian Languages and Literature",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Astronomy_ASTR",
+  "name": "Astronomy ASTR",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Astronomy_ASTR"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Astronomy ASTR",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Chemical_Engineering_CHEM_E",
+  "name": "Chemical Engineering CHEM E",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Chemical_Engineering_CHEM_E"
+   ]
+  ],
+  "path": "Courses > College of Engineering > Chemical Engineering CHEM E",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Chinese_CHIN",
+  "name": "Chinese CHIN",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Chinese_CHIN"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Chinese CHIN",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Civil_and_Environmental_Engineering_CEE",
+  "name": "Civil and Environmental Engineering CEE",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Civil_and_Environmental_Engineering_CEE"
+   ]
+  ],
+  "path": "Courses > College of Engineering > Civil and Environmental Engineering CEE",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Classics",
+  "name": "Classics",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Classics"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Classics",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+  "name": "College of Arts and Sciences",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering",
+  "name": "College of Engineering",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+   ]
+  ],
+  "path": "Courses > College of Engineering",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Computer_Science_and_Engineering",
+  "name": "Computer Science and Engineering",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Computer_Science_and_Engineering"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Computer Science and Engineering",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+  "name": "Courses",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses"
+   ]
+  ],
+  "path": "Courses",
+  "branch_ids": [],
+  "is_branch": false,
+  "bypass_pruning": true,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Earth_and_Space_Sciences",
+  "name": "Earth and Space Sciences",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Earth_and_Space_Sciences"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Earth and Space Sciences",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Economics_ECON",
+  "name": "Economics ECON",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Economics_ECON"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Economics ECON",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Electrical_Engineering_E_E",
+  "name": "Electrical Engineering E E",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Electrical_Engineering_E_E"
+   ]
+  ],
+  "path": "Courses > College of Engineering > Electrical Engineering E E",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#English_ENGL",
+  "name": "English ENGL",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#English_ENGL"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > English ENGL",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#French_Linguistics_FRLING",
+  "name": "French Linguistics FRLING",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#French_Linguistics_FRLING"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Linguistics > French Linguistics FRLING",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Geological_Sciences_GEOL",
+  "name": "Geological Sciences GEOL",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Earth_and_Space_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Earth_and_Space_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Geological_Sciences_GEOL"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Earth and Space Sciences > Geological Sciences GEOL",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Geophysics_GPHYS",
+  "name": "Geophysics GPHYS",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Earth_and_Space_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Earth_and_Space_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Geophysics_GPHYS"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Earth and Space Sciences > Geophysics GPHYS",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Greek_GREEK",
+  "name": "Greek GREEK",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Classics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Classics",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Greek_GREEK"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Classics > Greek GREEK",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Hindi_HINDI",
+  "name": "Hindi HINDI",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Hindi_HINDI"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Hindi HINDI",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History",
+  "name": "History",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > History",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History_and_Philosophy_of_Science_HPS",
+  "name": "History and Philosophy of Science HPS",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History_and_Philosophy_of_Science_HPS"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > History and Philosophy of Science HPS",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History_of_Asia_HSTAS",
+  "name": "History of Asia HSTAS",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History_of_Asia_HSTAS"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > History > History of Asia HSTAS",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History_of_the_Americas_HSTAA",
+  "name": "History of the Americas HSTAA",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History_of_the_Americas_HSTAA"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > History > History of the Americas HSTAA",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Indian_INDN",
+  "name": "Indian INDN",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Indian_INDN"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Indian INDN",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Indonesian_INDON",
+  "name": "Indonesian INDON",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Indonesian_INDON"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Indonesian INDON",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Japanese_JAPAN",
+  "name": "Japanese JAPAN",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Japanese_JAPAN"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Japanese JAPAN",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Korean_KOREAN",
+  "name": "Korean KOREAN",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Korean_KOREAN"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Korean KOREAN",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Latin_LATIN",
+  "name": "Latin LATIN",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Classics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Classics",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Latin_LATIN"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Classics > Latin LATIN",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics",
+  "name": "Linguistics",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Linguistics",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics_LING",
+  "name": "Linguistics LING",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics_LING"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Linguistics > Linguistics LING",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Materials_Science_and_Engineering",
+  "name": "Materials Science and Engineering",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Materials_Science_and_Engineering"
+   ]
+  ],
+  "path": "Courses > College of Engineering > Materials Science and Engineering",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Engineering"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Mathematics_MATH",
+  "name": "Mathematics MATH",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Mathematics_MATH"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Mathematics MATH",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Modern_European_History_HSTEU",
+  "name": "Modern European History HSTEU",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#History",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Modern_European_History_HSTEU"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > History > Modern European History HSTEU",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Romance_Linguistics_ROLING",
+  "name": "Romance Linguistics ROLING",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Romance_Linguistics_ROLING"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Linguistics > Romance Linguistics ROLING",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Sanskrit_SNKRT",
+  "name": "Sanskrit SNKRT",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Sanskrit_SNKRT"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Sanskrit SNKRT",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Spanish_Linguistics_SPLING",
+  "name": "Spanish Linguistics SPLING",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Linguistics",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Spanish_Linguistics_SPLING"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Linguistics > Spanish Linguistics SPLING",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Thai_THAI",
+  "name": "Thai THAI",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Thai_THAI"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Thai THAI",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Vietnamese_VIET",
+  "name": "Vietnamese VIET",
+  "parent_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature"
+  ],
+  "paths": [
+   [
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Courses",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Asian_Languages_and_Literature",
+    "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#Vietnamese_VIET"
+   ]
+  ],
+  "path": "Courses > College of Arts and Sciences > Asian Languages and Literature > Vietnamese VIET",
+  "branch_ids": [
+   "http://iit.demokritos.gr/~vspiliop/mini_washington.owl#College_of_Arts_and_Sciences"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ }
+]

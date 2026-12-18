@@ -1,0 +1,1087 @@
+[
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff",
+  "name": "AcademicStaff",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Employee"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff"
+   ]
+  ],
+  "path": "Person > Employee > AcademicStaff",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#AdministrativeStaff",
+  "name": "AdministrativeStaff",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Employee"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AdministrativeStaff"
+   ]
+  ],
+  "path": "Person > Employee > AdministrativeStaff",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Article",
+  "name": "Article",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Article"
+   ]
+  ],
+  "path": "Article",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Article"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#AssistantProfessor",
+  "name": "AssistantProfessor",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff",
+    "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AssistantProfessor"
+   ]
+  ],
+  "path": "Person > Employee > AcademicStaff > FacultyMember > AssistantProfessor",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#AssociateProfessor",
+  "name": "AssociateProfessor",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff",
+    "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AssociateProfessor"
+   ]
+  ],
+  "path": "Person > Employee > AcademicStaff > FacultyMember > AssociateProfessor",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Association",
+  "name": "Association",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Organization",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Association"
+   ]
+  ],
+  "path": "Organization > Association",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Book",
+  "name": "Book",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Book"
+   ]
+  ],
+  "path": "Book",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Book"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Booklet",
+  "name": "Booklet",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Booklet"
+   ]
+  ],
+  "path": "Booklet",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Booklet"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Conference",
+  "name": "Conference",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Event",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Conference"
+   ]
+  ],
+  "path": "Event > Conference",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Department",
+  "name": "Department",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Organization",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Department"
+   ]
+  ],
+  "path": "Organization > Department",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#DevelopmentProject",
+  "name": "DevelopmentProject",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Project"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Project",
+    "http://www.aifb.uni-karlsruhe.de/ontology#DevelopmentProject"
+   ]
+  ],
+  "path": "Project > DevelopmentProject",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Project"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+  "name": "Employee",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee"
+   ]
+  ],
+  "path": "Person > Employee",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Enterprise",
+  "name": "Enterprise",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Organization",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Enterprise"
+   ]
+  ],
+  "path": "Organization > Enterprise",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Event",
+  "name": "Event",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+   ]
+  ],
+  "path": "Event",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Exhibition",
+  "name": "Exhibition",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Event",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Exhibition"
+   ]
+  ],
+  "path": "Event > Exhibition",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember",
+  "name": "FacultyMember",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff",
+    "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember"
+   ]
+  ],
+  "path": "Person > Employee > AcademicStaff > FacultyMember",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#FullProfessor",
+  "name": "FullProfessor",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff",
+    "http://www.aifb.uni-karlsruhe.de/ontology#FacultyMember",
+    "http://www.aifb.uni-karlsruhe.de/ontology#FullProfessor"
+   ]
+  ],
+  "path": "Person > Employee > AcademicStaff > FacultyMember > FullProfessor",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Graduate",
+  "name": "Graduate",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Student"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Student",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Graduate"
+   ]
+  ],
+  "path": "Person > Student > Graduate",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#InBook",
+  "name": "InBook",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#InBook"
+   ]
+  ],
+  "path": "InBook",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#InBook"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#InCollection",
+  "name": "InCollection",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#InCollection"
+   ]
+  ],
+  "path": "InCollection",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#InCollection"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#InProceedings",
+  "name": "InProceedings",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#InProceedings"
+   ]
+  ],
+  "path": "InProceedings",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#InProceedings"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Institute",
+  "name": "Institute",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Organization",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Institute"
+   ]
+  ],
+  "path": "Organization > Institute",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Lecture",
+  "name": "Lecture",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Event",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Lecture"
+   ]
+  ],
+  "path": "Event > Lecture",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Lecturer",
+  "name": "Lecturer",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#AcademicStaff",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Lecturer"
+   ]
+  ],
+  "path": "Person > Employee > AcademicStaff > Lecturer",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Manager",
+  "name": "Manager",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Employee"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Manager"
+   ]
+  ],
+  "path": "Person > Employee > Manager",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Manual",
+  "name": "Manual",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Manual"
+   ]
+  ],
+  "path": "Manual",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Manual"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#MasterThesis",
+  "name": "MasterThesis",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Thesis"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Thesis",
+    "http://www.aifb.uni-karlsruhe.de/ontology#MasterThesis"
+   ]
+  ],
+  "path": "Thesis > MasterThesis",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Thesis"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Meeting",
+  "name": "Meeting",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Event",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Meeting"
+   ]
+  ],
+  "path": "Event > Meeting",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Misc",
+  "name": "Misc",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Misc"
+   ]
+  ],
+  "path": "Misc",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Misc"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Organization",
+  "name": "Organization",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+   ]
+  ],
+  "path": "Organization",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+  "name": "Person",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+   ]
+  ],
+  "path": "Person",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#PhDStudent",
+  "name": "PhDStudent",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Graduate"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Student",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Graduate",
+    "http://www.aifb.uni-karlsruhe.de/ontology#PhDStudent"
+   ]
+  ],
+  "path": "Person > Student > Graduate > PhDStudent",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#PhDThesis",
+  "name": "PhDThesis",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Thesis"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Thesis",
+    "http://www.aifb.uni-karlsruhe.de/ontology#PhDThesis"
+   ]
+  ],
+  "path": "Thesis > PhDThesis",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Thesis"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Proceedings",
+  "name": "Proceedings",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Proceedings"
+   ]
+  ],
+  "path": "Proceedings",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Proceedings"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Product",
+  "name": "Product",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Product"
+   ]
+  ],
+  "path": "Product",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Product"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Project",
+  "name": "Project",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Project"
+   ]
+  ],
+  "path": "Project",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Project"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#ProjectMeeting",
+  "name": "ProjectMeeting",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Meeting"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Event",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Meeting",
+    "http://www.aifb.uni-karlsruhe.de/ontology#ProjectMeeting"
+   ]
+  ],
+  "path": "Event > Meeting > ProjectMeeting",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#ProjectReport",
+  "name": "ProjectReport",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Report"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Publication",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Report",
+    "http://www.aifb.uni-karlsruhe.de/ontology#ProjectReport"
+   ]
+  ],
+  "path": "Publication > Report > ProjectReport",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Publication"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Publication",
+  "name": "Publication",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Publication"
+   ]
+  ],
+  "path": "Publication",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Publication"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Report",
+  "name": "Report",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Publication"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Publication",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Report"
+   ]
+  ],
+  "path": "Publication > Report",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Publication"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#ResearchGroup",
+  "name": "ResearchGroup",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Organization",
+    "http://www.aifb.uni-karlsruhe.de/ontology#ResearchGroup"
+   ]
+  ],
+  "path": "Organization > ResearchGroup",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#ResearchProject",
+  "name": "ResearchProject",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Project"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Project",
+    "http://www.aifb.uni-karlsruhe.de/ontology#ResearchProject"
+   ]
+  ],
+  "path": "Project > ResearchProject",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Project"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#ResearchTopic",
+  "name": "ResearchTopic",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Topic"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Topic",
+    "http://www.aifb.uni-karlsruhe.de/ontology#ResearchTopic"
+   ]
+  ],
+  "path": "Topic > ResearchTopic",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Topic"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#SoftwareComponent",
+  "name": "SoftwareComponent",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Product"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Product",
+    "http://www.aifb.uni-karlsruhe.de/ontology#SoftwareComponent"
+   ]
+  ],
+  "path": "Product > SoftwareComponent",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Product"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#SoftwareProject",
+  "name": "SoftwareProject",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#DevelopmentProject"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Project",
+    "http://www.aifb.uni-karlsruhe.de/ontology#DevelopmentProject",
+    "http://www.aifb.uni-karlsruhe.de/ontology#SoftwareProject"
+   ]
+  ],
+  "path": "Project > DevelopmentProject > SoftwareProject",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Project"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Student",
+  "name": "Student",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Student"
+   ]
+  ],
+  "path": "Person > Student",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#TechnicalReport",
+  "name": "TechnicalReport",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Report"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Publication",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Report",
+    "http://www.aifb.uni-karlsruhe.de/ontology#TechnicalReport"
+   ]
+  ],
+  "path": "Publication > Report > TechnicalReport",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Publication"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#TechnicalStaff",
+  "name": "TechnicalStaff",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Employee"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Employee",
+    "http://www.aifb.uni-karlsruhe.de/ontology#TechnicalStaff"
+   ]
+  ],
+  "path": "Person > Employee > TechnicalStaff",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Thesis",
+  "name": "Thesis",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Thesis"
+   ]
+  ],
+  "path": "Thesis",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Thesis"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Topic",
+  "name": "Topic",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Topic"
+   ]
+  ],
+  "path": "Topic",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Topic"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Undergraduate",
+  "name": "Undergraduate",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Student"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Person",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Student",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Undergraduate"
+   ]
+  ],
+  "path": "Person > Student > Undergraduate",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Person"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#University",
+  "name": "University",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Organization",
+    "http://www.aifb.uni-karlsruhe.de/ontology#University"
+   ]
+  ],
+  "path": "Organization > University",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Organization"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Unpublished",
+  "name": "Unpublished",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Unpublished"
+   ]
+  ],
+  "path": "Unpublished",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Unpublished"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.aifb.uni-karlsruhe.de/ontology#Workshop",
+  "name": "Workshop",
+  "parent_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "paths": [
+   [
+    "http://www.aifb.uni-karlsruhe.de/ontology#Event",
+    "http://www.aifb.uni-karlsruhe.de/ontology#Workshop"
+   ]
+  ],
+  "path": "Event > Workshop",
+  "branch_ids": [
+   "http://www.aifb.uni-karlsruhe.de/ontology#Event"
+  ],
+  "is_branch": false,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.w3.org/TR/xmlschema-2/#integer",
+  "name": "integer",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.w3.org/TR/xmlschema-2/#integer"
+   ]
+  ],
+  "path": "integer",
+  "branch_ids": [
+   "http://www.w3.org/TR/xmlschema-2/#integer"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ },
+ {
+  "id": "http://www.w3.org/TR/xmlschema-2/#string",
+  "name": "string",
+  "parent_ids": [],
+  "paths": [
+   [
+    "http://www.w3.org/TR/xmlschema-2/#string"
+   ]
+  ],
+  "path": "string",
+  "branch_ids": [
+   "http://www.w3.org/TR/xmlschema-2/#string"
+  ],
+  "is_branch": true,
+  "bypass_pruning": false,
+  "desc": ""
+ }
+]
